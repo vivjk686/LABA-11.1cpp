@@ -1,0 +1,3 @@
+BASIC is a classic language.
+In BASIC, symbols B, A, S, I, C appear often.
+Let's test: ABBA, CLASS, SI!
